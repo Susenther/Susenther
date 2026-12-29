@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Susenther E. I build things that work after the demo ends. Currently building full-stack apps at GAN Matrix.">
+    <img src="assets/about.svg" width="100%" alt="Susenther E. I like knowing how things work, so I build them. Ask me what broke last. There's always a story.">
 </p>
 
 <p align="center">
@@ -24,6 +24,6 @@
 
 ### Say hi
 
-Open to work in Chennai, Bangalore and Coimbatore.
+Software intern at GyanMatrix . Open to work in Chennai, Bangalore and Coimbatore.
 
 [LinkedIn](https://linkedin.com/in/susenther) · [susenthar289@gmail.com](mailto:susenthar289@gmail.com)
