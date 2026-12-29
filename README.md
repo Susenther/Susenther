@@ -24,6 +24,6 @@
 
 ### Say hi
 
-Software intern at GyanMatrix . Open to work in Chennai, Bangalore and Coimbatore.
+Software intern at GyanMatrix.Open to work in Chennai, Bangalore and Coimbatore.
 
 [LinkedIn](https://linkedin.com/in/susenther) · [susenthar289@gmail.com](mailto:susenthar289@gmail.com)
